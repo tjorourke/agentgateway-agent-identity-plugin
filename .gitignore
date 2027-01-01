@@ -1,0 +1,9 @@
+dist/
+target/
+license.key
+*.key
+jwks.json
+config.yaml
+env
+.env
+plugins/

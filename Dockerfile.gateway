@@ -1,0 +1,2 @@
+FROM us-docker.pkg.dev/solo-public/enterprise-agentgateway/agentgateway-enterprise:2026.12.2
+COPY --chown=65532:65532 dist/plugin.so /plugins/agentid/plugin.so

@@ -1,0 +1,4 @@
+*
+!dist/plugin.so
+!Dockerfile
+!Dockerfile.gateway
